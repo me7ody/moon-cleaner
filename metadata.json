@@ -1,0 +1,6 @@
+{
+  "name": "月面洁癖计划",
+  "description": "用一把牙刷打扫整个月球的 3D 全屏互动游戏，包含装备定制、月面图鉴、随机奇遇与每日 100 次 AI 月球电台体验。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
